@@ -1,0 +1,65 @@
+/* .left-section-title {
+    max-width: 50%;
+} */
+.left-section-title p {
+    font-weight: bold;
+    font-size: 118px;
+    margin: 0 !important;
+    line-height: 130px;
+    padding: 37px 0;
+}
+
+.reviews-icones img {
+    width: 48px;
+    border-radius: 50%;
+    border: 2px solid;
+    position: relative;
+    left: 15px;
+}
+
+.reviews-icones {
+    position: absolute;
+}
+.reviews-icones img:nth-child(1) {
+    position: relative;
+    left: 28px;
+    z-index: 0;
+}
+.reviews-icones img:nth-child(2) {
+    position: relative;
+    left: 21px;
+    z-index: 1;
+}
+.reviews-icones img:nth-child(3) {
+    z-index: 2;
+}
+.reviews-icones img:nth-child(4) {
+    z-index: 3;
+    position: relative;
+    left: 0px;
+    border: none;
+}
+
+.reviews-stars img {
+    width: 216px;
+    margin-top: 23px;
+    margin-left: 5px;
+}
+.left-section {
+    max-width: 50%;
+}
+.left-section-reviews p {
+    margin-left: 34px;
+    font-weight: bold;
+    font-size: x-large;
+}
+.left-section-reviews {
+    margin-top: 60px;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 93vh;
+}

@@ -1,0 +1,64 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+.book-table p {
+    font-weight: bold;
+    padding: 8px 0;
+}
+.book-table {
+    padding: 100px 300px;
+    text-align: center;
+}
+.book-table button {
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    margin-top: 20px;
+}
+.book-table p:nth-child(1) {
+    font-size: 24px;
+}
+.book-table p:nth-child(2) {
+    font-size: 50px;
+}
+.book-table p:nth-child(3) {
+    font-size: 24px;
+}
+
+.footer {
+  background: #000; /* Black background */
+  color: #fff;
+  padding: 30px 16px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #d32f2f; /* Red hover */
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #aaa;
+}
